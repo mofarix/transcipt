@@ -1,0 +1,9 @@
+# Mediendateien nicht versionieren
+inputs/*
+!inputs/.gitkeep
+outputs/*
+!outputs/.gitkeep
+*.mp3
+*.wav
+*.m4a
+*.mp4

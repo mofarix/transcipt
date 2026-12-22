@@ -1,0 +1,3 @@
+﻿faster-whisper>=1.1
+# PyAV >= 16 entfernt ein von faster-whisper genutztes Argument (metadata_errors)
+av>=12,<16
